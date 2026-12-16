@@ -1,0 +1,18 @@
+[package]
+name = "ara951"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 951 Destilação de Modelos — simulação rotulada de professor ensinando aluno leve, local, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara951"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara951"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
