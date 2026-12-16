@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#2e1c0e"/>
+  <!-- pescoço de cisne -->
+  <path d="M112 52 C 160 34, 196 66, 198 128" fill="none" stroke="#b87333" stroke-width="11" stroke-linecap="round"/>
+  <path d="M112 52 C 160 34, 196 66, 198 128" fill="none" stroke="#e0a35c" stroke-width="4" stroke-linecap="round"/>
+  <!-- barril da serpentina -->
+  <rect x="172" y="128" width="52" height="66" rx="8" fill="#7a5230"/>
+  <rect x="172" y="144" width="52" height="6" fill="#4c3319"/>
+  <rect x="172" y="172" width="52" height="6" fill="#4c3319"/>
+  <path d="M186 136 q24 10 0 20 q-24 10 0 20" fill="none" stroke="#d98e4a" stroke-width="5" stroke-linecap="round"/>
+  <!-- capitel -->
+  <path d="M62 118 C 54 78, 76 56, 98 48 C 120 56, 142 78, 134 118 Z" fill="#c47c3d"/>
+  <path d="M72 112 C 66 84, 80 66, 94 58" fill="none" stroke="#eec088" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="98" cy="44" r="7" fill="#8a4d1c"/>
+  <!-- caldeira -->
+  <path d="M38 196 C 32 148, 56 120, 98 116 C 140 120, 164 148, 158 196 Z" fill="#b87333"/>
+  <path d="M54 186 C 50 152, 64 132, 84 124" fill="none" stroke="#eec088" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="98" cy="117" rx="42" ry="8" fill="#8a4d1c"/>
+  <ellipse cx="98" cy="114" rx="42" ry="8" fill="#d98e4a"/>
+  <g fill="#7c4a1e">
+    <circle cx="62" cy="168" r="3"/><circle cx="84" cy="182" r="3"/>
+    <circle cx="112" cy="182" r="3"/><circle cx="134" cy="168" r="3"/>
+  </g>
+  <!-- gota e frasco -->
+  <path d="M198 194 L198 204" stroke="#d98e4a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M198 208 c6 8 6 13 0 16 c-6 -3 -6 -8 0 -16" fill="#57b3a6"/>
+  <!-- fogo -->
+  <path d="M58 220 C 68 200, 80 208, 88 192 C 96 210, 106 200, 114 212 C 122 202, 130 210, 136 220 Z" fill="#e06a1e"/>
+  <path d="M76 220 C 82 206, 90 210, 97 200 C 104 210, 112 208, 118 220 Z" fill="#f4b942"/>
+  <rect x="44" y="220" width="108" height="7" rx="3" fill="#4c3319"/>
+</svg>
